@@ -1,0 +1,796 @@
+<!doctype html>
+<html lang="zxx">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="description" content="Hiroto Template" />
+    <meta name="keywords" content="Hiroto, unica, creative, html" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Hôtel Le Destin</title>
+
+    <!-- Css Styles -->
+    <link rel="stylesheet" href="css/bootstrap.min.css" type="text/css" />
+    <link rel="stylesheet" href="css/font-awesome.min.css" type="text/css" />
+    <link rel="stylesheet" href="css/elegant-icons.css" type="text/css" />
+    <link rel="stylesheet" href="css/nice-select.css" type="text/css" />
+    <link rel="stylesheet" href="css/jquery-ui.min.css" type="text/css" />
+    <link rel="stylesheet" href="css/owl.carousel.min.css" type="text/css" />
+    <link rel="stylesheet" href="css/slicknav.min.css" type="text/css" />
+    <link rel="stylesheet" href="css/style.css" type="text/css" />
+  </head>
+
+  <body>
+    <!-- Page Preloder -->
+    <div id="preloder">
+      <div class="loader"></div>
+    </div>
+
+    <!-- Offcanvas Menu Begin -->
+    <div class="offcanvas-menu-overlay"></div>
+    <div class="offcanvas-menu-wrapper">
+      <div class="offcanvas__logo">
+        <a href="./index.html">
+          <img src="img/logo.png" alt="" />
+        </a>
+      </div>
+      <div id="mobile-menu-wrap"></div>
+      <div class="offcanvas__btn__widget">
+        <a href="#">Book Now <span class="arrow_right"></span></a>
+      </div>
+      <div class="offcanvas__widget">
+        <ul>
+          <li>
+            <span class="icon_pin_alt"></span> A 100m du Carrefour Tchiakpe,
+            Cotonou, Bénin
+          </li>
+          <li><span class="icon_phone"></span> +229 0163941009</li>
+        </ul>
+      </div>
+      <!-- <div class="offcanvas__language">
+            <img src="img/lan.png" alt="">
+            <span>English</span>
+            <i class="fa fa-angle-down"></i>
+            <ul>
+                <li>English</li>
+                <li>Bangla</li>
+            </ul>
+        </div> -->
+      <!-- <div class="offcanvas__auth">
+            <ul>
+                <li><a href="#">Login</a></li>
+                <li><a href="#">Register</a></li>
+            </ul>
+        </div> -->
+    </div>
+    <!-- Offcanvas Menu End -->
+
+    <!-- Header Section Begin -->
+    <header class="header">
+      <div class="header__top">
+        <div class="container">
+          <div class="row">
+            <div class="col-lg-7">
+              <ul class="header__top__widget">
+                <li>
+                  <span class="icon_pin_alt"></span>A 100 m du Carrefour
+                  Tchiakpe, Cotonou, Bénin
+                </li>
+                <!-- <li><span class="icon_phone"></span> (+229) 01-63-94-10-09</li> -->
+              </ul>
+            </div>
+            <div class="col-lg-5">
+              <div class="header__top__right">
+                <div class="header__top__widget">
+                  <ul>
+                    <li><span class="icon_phone"></span> +229 0163941009</li>
+                    <!-- <li><a href="#">Register</a></li> -->
+                  </ul>
+                </div>
+                <!-- <div class="header__top__language">
+                                <img src="img/lan.png" alt="">
+                                <span>English</span>
+                                <i class="fa fa-angle-down"></i>
+                                <ul>
+                                    <li>English</li>
+                                    <li>Bangla</li>
+                                </ul>
+                            </div> -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="header__nav__option">
+        <div class="container">
+          <div class="row">
+            <div class="col-lg-2">
+              <div class="header__logo">
+                <a href="./index.html">
+                  <img src="img/logo.png" alt="" class="logo" />
+                </a>
+              </div>
+            </div>
+            <div class="col-lg-10">
+              <div class="header__nav">
+                <nav class="header__menu">
+                  <ul class="menu__class">
+                    <li class="active"><a href="./index.html">Home</a></li>
+                    <li><a href="./rooms.html">Chambres</a></li>
+                    <li><a href="./about.html">À propos</a></li>
+                    <li>
+                      <a href="#">Page</a>
+                      <ul class="dropdown">
+                        <li><a href="./room-details.html">Détails</a></li>
+                        <li>
+                          <a href="./blog-details.html">Détails du Blog</a>
+                        </li>
+                      </ul>
+                    </li>
+                    <li><a href="./blog.html">Actualités</a></li>
+                    <li><a href="./contact.html">Contact</a></li>
+                  </ul>
+                </nav>
+                <div class="header__nav__widget">
+                  <a href="#reservationForm"
+                    >Réserver <span class="arrow_right"></span
+                  ></a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="canvas__open">
+            <span class="fa fa-bars"></span>
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- Header Section End -->
+
+    <!-- Hero Section Begin -->
+    <section class="hero spad set-bg" data-setbg="img/hero.jpg">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-12">
+            <div class="hero__text">
+              <h4>BIENVENUE À L'HÔTEL LE DESTIN</h4>
+              <h2>L'élégance d'un séjour, le plaisir de se sentir chez soi.</h2>
+            </div>
+
+            <form id="reservationForm" class="filter__form">
+            
+              <div class="filter__form__item">
+                <p>Date d'arrivée</p>
+                <div class="filter__form__datepicker">
+                  <span class="icon_calendar"></span>
+                  <input type="date" id="checkin" required />
+                </div>
+              </div>
+
+            
+              <div class="filter__form__item">
+                <p>Date de départ</p>
+                <div class="filter__form__datepicker">
+                  <span class="icon_calendar"></span>
+                  <input type="date" id="checkout" required />
+                </div>
+              </div>
+
+
+              <div class="filter__form__item filter__form__item--select">
+                <p>Nombre de personnes</p>
+                <div class="filter__form__select">
+                  <select id="adults" required>
+                    <option value="1">1 personne</option>
+                    <option value="2" selected>2 personnes</option>
+                    <option value="3">3 personnes</option>
+                    <option value="4">4 adultes</option>
+                    <option value="5">5 adultes</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="filter__form__item filter__form__item--select">
+                <p>Nombre de chambres</p>
+                <div class="filter__form__select">
+                  <select id="rooms" required>
+                    <option value="1" selected>1 chambre</option>
+                    <option value="2">2 chambres</option>
+                    <option value="3">3 chambres</option>
+                    <option value="4">4 chambres</option>
+                    <option value="5">5 chambres</option>
+                    <option value="6">6 chambres</option>
+                    <option value="7">7 chambres</option>
+                    <option value="8">8 chambres</option>
+                    <option value="9">9 chambres</option>
+                    <option value="10">10 chambres</option>
+                    <option value="11">11 chambres</option>
+                    <option value="12">12 chambres</option>
+                  </select>
+                </div>
+              </div>
+              <button type="submit">RÉSERVER</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Hero Section End -->
+
+    <!-- Home About Section Begin -->
+    <section class="home-about">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-6">
+            <div class="home__about__text">
+              <div class="section-title">
+                <h5>À propos de nous</h5>
+                <h2>Votre confort, notre priorité. Votre séjour, notre plaisir.</h2>
+              </div>
+              <p class="first-para">
+                Découvrez l'Hôtel le Destin, votre adresse de référence à Cotonou. Profitez d'un cadre accueillant et d'une atmosphère agréable, où chaque séjour est une invitation à la détente, au confort et à la sérénité.
+              </p>
+              <!-- <p class="last-para">
+                Sed ut perspiciatis unde omnis iste natus error sit voluptatem
+                accusantium doloremque.
+              </p>
+              <img src="img/home-about/sign.png" alt="" /> -->
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="home__about__pic">
+              <img src="img/home-about/home-about.png" alt="" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Home About Section End -->
+
+    <!-- Services Section Begin -->
+    <section class="services spad">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-4 col-md-4 col-sm-6">
+            <div class="services__item">
+              <img src="img/services/services-1.png" alt="" />
+              <h4>Connexion Wi-Fi gratuite</h4>
+              <p>
+                Bénéficiez d'un accès Wi-Fi gratuit au sein de notre espace et profitez d'une connexion Internet pour vos besoins professionnels et personnels, tout au long de votre séjour.
+              </p>
+            </div>
+          </div>
+          <!-- <div class="col-lg-4 col-md-4 col-sm-6">
+            <div class="services__item">
+              <img src="img/services/services-2.png" alt="" />
+              <h4>Premium Pool</h4>
+              <p>
+                Choose from 4 unique ready made concepts, let us help you create
+                the concept perfect for you or let HCA.
+              </p>
+            </div>
+          </div> -->
+          <div class="col-lg-4 col-md-4 col-sm-6">
+            <div class="services__item">
+              <img src="img/services/services-3.png" alt="" />
+              <h4>Un instant café, tout en confort</h4>
+              <p>
+                Savourez le plaisir d'un bon café à tout moment de la journée grâce à notre machine à café, pensée pour agrémenter votre séjour d'une touche de confort et de convivialité.
+              </p>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-4 col-sm-6">
+            <div class="services__item">
+              <img src="img/services/services-4.png" alt="" />
+              <h4>Un espace bar aux saveurs raffinées</h4>
+              <p>
+                Offrez-vous un agréable moment de détente dans notre espace bar, où vous pourrez apprécier une sélection de vins et de boissons dans une atmosphère chaleureuse et conviviale.
+              </p>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-4 col-sm-6">
+            <div class="services__item">
+              <img src="img/services/services-5.png" alt="" />
+              <h4>Divertissement en haute définition</h4>
+              <p>
+               Profitez de vos programmes et divertissements préférés sur notre téléviseur HD, pour des moments de détente et de confort dans l'intimité de votre chambre.
+              </p>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-4 col-sm-6">
+            <div class="services__item">
+              <img src="img/services/services-6.png" alt="" />
+              <h4>Une expérience culinaire à savourer</h4>
+              <p>
+               Laissez-vous séduire par notre espace de restauration, où saveurs, qualité et convivialité se rencontrent pour faire de chaque repas un agréable moment de plaisir durant votre séjour.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Services Section End -->
+
+    <!-- Home Room Section Begin -->
+    <section class="home-room spad">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-12">
+            <div class="section-title">
+              <h5>Nos Chambres</h5>
+              <h2>Découvrez nos chambres</h2>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="container-fluid">
+        <div class="row">
+          <div class="col-lg-3 col-md-6 col-sm-6 p-0">
+            <div
+              class="home__room__item set-bg"
+              data-setbg="img/home-room/hr-1.jpg"
+            >
+              <div class="home__room__title">
+                <h4>Chambre Standard</h4>
+                <h2><sup>F</sup> 20.500<span>/jrs</span></h2>
+              </div>
+              <a href="#reservationForm">Réserver Maintenant</a>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 col-sm-6 p-0">
+            <div
+              class="home__room__item set-bg"
+              data-setbg="img/home-room/hr-2.jpg"
+            >
+              <div class="home__room__title">
+                <h4>Chambre Standard</h4>
+                <h2><sup>F</sup> 20.500<span>/jrs</span></h2>
+              </div>
+              <a href="#reservationForm">Réserver Maintenant</a>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 col-sm-6 p-0">
+            <div
+              class="home__room__item set-bg"
+              data-setbg="img/home-room/hr-3.jpg"
+            >
+              <div class="home__room__title">
+                <h4>Chambre Standard</h4>
+                <h2><sup>F</sup> 20.500<span>/jrs</span></h2>
+              </div>
+              <a href="#reservationForm">Réserver Maintenant</a>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 col-sm-6 p-0">
+            <div
+              class="home__room__item set-bg"
+              data-setbg="img/home-room/hr-4.jpg"
+            >
+              <div class="home__room__title">
+                <h4>Chambre Standard</h4>
+                <h2><sup>F</sup> 20.500<span>/jrs</span></h2>
+              </div>
+              <a href="#reservationForm">Réserver Maintenant</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="container">
+        <div class="home__explore">
+          <div class="row">
+            <div class="col-lg-9 col-md-8">
+              <h3>Votre prochain séjour mérite le meilleur. Découvrez le confort de nos chambres et profitez d'un accueil chaleureux.</h3>
+            </div>
+            <div class="col-lg-3 col-md-4 text-center">
+              <a href="#reservationForm" class="primary-btn">En savoir plus</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Home Room Section End -->
+
+    <!-- Testimonial Section Begin -->
+    <section class="testimonial spad">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-5">
+            <div class="testimonial__pic">
+              <img src="img/testimonial-leftt.jpg" alt="" />
+            </div>
+          </div>
+          <div class="col-lg-7">
+            <div class="testimonial__text">
+              <div class="section-title">
+                <h5>Témoignages clients</h5>
+                <h2>Que disent nos clients de leur séjour ?</h2>
+              </div>
+              <div class="testimonial__slider__content">
+                <div class="testimonial__slider owl-carousel">
+                  <div class="testimonial__item">
+                    <h5>Avis détaillé:</h5>
+                    <div class="rating">
+                      <i class="fa fa-star"></i>
+                      <i class="fa fa-star"></i>
+                      <i class="fa fa-star"></i>
+                      <i class="fa fa-star"></i>
+                      <i class="fa fa-star-o"></i>
+                    </div>
+                    <p>
+                     J'ai passé un excellent séjour à l'Hôtel le Destin. Dès mon arrivée, j'ai apprécié l'accueil chaleureux et l'attention portée aux clients. La chambre était propre, climatisée et confortable. C'est une adresse que je recommande à toute personne recherchant un cadre agréable pour se reposer à Ouidah.
+                    </p>
+                    <div class="testimonial__author">
+                      <div class="row">
+                        <div class="col-lg-6 col-md-6">
+                          <div class="testimonial__author__title">
+                            <h5>Crys Audrey DAHOU</h5>
+                            <span>Guide Local</span>
+                          </div>
+                        </div>
+                        <div class="col-lg-6 col-md-6">
+                          <div class="testimonial__author__social">
+                            <a href="#"><i class="fa fa-facebook"></i></a>
+                            <a href="#"><i class="fa fa-instagram"></i></a>
+                            <a href="#"><i class="fa fa-tiktok"></i></a>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="testimonial__item">
+                    <h5>Avis détaillé:</h5>
+                    <div class="rating">
+                      <i class="fa fa-star"></i>
+                      <i class="fa fa-star"></i>
+                      <i class="fa fa-star"></i>
+                      <i class="fa fa-star"></i>
+                      <i class="fa fa-star-half-o"></i>
+                      <i class="fa fa-star-o"></i>
+                    </div>
+                    <p>
+                      Une très belle expérience ! Le personnel est accueillant, disponible et toujours attentif aux besoins des clients. L'environnement est agréable et les chambres offrent un bon niveau de confort. J'ai particulièrement apprécié la qualité de l'accueil et le sentiment de tranquillité durant mon séjour.
+                    </p>
+                    <div class="testimonial__author">
+                      <div class="row">
+                        <div class="col-lg-6 col-md-6">
+                          <div class="testimonial__author__title">
+                            <h5>Didier Lemer</h5>
+                            <span>Guide Local</span>
+                          </div>
+                        </div>
+                        <div class="col-lg-6 col-md-6">
+                          <div class="testimonial__author__social">
+                            <a href="#"><i class="fa fa-facebook"></i></a>
+                            <a href="#"><i class="fa fa-instagram"></i></a>
+                            <a href="#"><i class="fa fa-tiktok"></i></a>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="testimonial__item">
+                    <h5>Avis détaillé:</h5>
+                    <div class="rating">
+                      <i class="fa fa-star"></i>
+                      <i class="fa fa-star"></i>
+                      <i class="fa fa-star"></i>
+                      <i class="fa fa-star"></i>
+                      <i class="fa fa-star-o"></i>
+                    </div>
+                    <p>
+                     Je garde un très bon souvenir de mon passage à l'Hôtel le Destin. La chambre climatisée était confortable et bien entretenue. J'ai également apprécié les équipements mis à disposition et l'atmosphère conviviale de l'établissement. Une expérience satisfaisante que je serais heureux de renouveler.
+                    </p>
+                    <div class="testimonial__author">
+                      <div class="row">
+                        <div class="col-lg-6 col-md-6">
+                          <div class="testimonial__author__title">
+                            <h5>Farrren Edoh Bossa</h5>
+                            <span>Commerçant</span>
+                          </div>
+                        </div>
+                        <div class="col-lg-6 col-md-6">
+                          <div class="testimonial__author__social">
+                            <a href="#"><i class="fa fa-facebook"></i></a>
+                            <a href="#"><i class="fa fa-instagram"></i></a>
+                            <a href="#"><i class="fa fa-tiktok"></i></a>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="testimonial__item">
+                    <h5>Avis détaillé:</h5>
+                    <div class="rating">
+                      <i class="fa fa-star"></i>
+                      <i class="fa fa-star"></i>
+                      <i class="fa fa-star"></i>
+                      <i class="fa fa-star"></i>
+                      <i class="fa fa-star-o"></i>
+                      <i class="fa fa-star-o"></i>
+                    </div>
+                    <p>
+                     L'Hôtel le Destin est une belle découverte. L'accueil, le confort des chambres et l'ambiance générale ont contribué à rendre mon séjour agréable. Que ce soit pour un déplacement professionnel ou un séjour personnel, c'est une adresse à considérer pour profiter d'un moment de détente à Ouidah.
+                    </p>
+                    <div class="testimonial__author">
+                      <div class="row">
+                        <div class="col-lg-6 col-md-6">
+                          <div class="testimonial__author__title">
+                            <h5>Marianaud TCHIAKPE</h5>
+                            <span>Étudiant à HECM</span>
+                          </div>
+                        </div>
+                        <div class="col-lg-6 col-md-6">
+                          <div class="testimonial__author__social">
+                            <a href="#"><i class="fa fa-facebook"></i></a>
+                            <a href="#"><i class="fa fa-instagram"></i></a>
+                            <a href="#"><i class="fa fa-tiktok"></i></a>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="slide-num" id="snh-1"></div>
+                <div class="slider__progress"><span></span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Testimonial Section End -->
+
+    <!-- Chooseus Section Begin -->
+    <div class="chooseus spad set-bg" data-setbg="img/chooseus-bg.jpg">
+      <div class="container">
+        <div class="row d-flex justify-content-center">
+          <div class="col-lg-8 text-center">
+            <div class="chooseus__text">
+              <div class="section-title">
+                <h5>Pourquoi nous choisir ?</h5>
+                <h3>
+                 Découvrez l'Hôtel le Destin, une adresse où confort, hospitalité et convivialité se conjuguent pour rendre chaque séjour agréable. Que votre visite à Ouidah soit professionnelle ou personnelle, nous mettons tout en œuvre pour vous offrir une expérience à la hauteur de vos attentes.
+                </h3>
+              </div>
+              <a href="#reservationForm" class="primary-btn">Réserver Maintenant</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Chooseus Section End -->
+
+    <!-- Gallery Section Begin -->
+    <section class="gallery spad">
+      <div class="gallery__text">
+        <div class="container">
+          <div class="row">
+            <div class="col-lg-6 col-md-6 col-sm-6">
+              <div class="section-title">
+                <h5>Restaurant & Bar</h5>
+                <h2>Découvrez un espace dédié aux plaisirs de la table et aux moments de détente.</h2>
+              </div>
+            </div>
+            <div class="col-lg-6 col-md-6 col-sm-6">
+              <div class="gallery__title">
+                <p>
+                  Entre une expérience culinaire savoureuse et une sélection de boissons, notre restaurant et notre bar vous accueillent dans une atmosphère conviviale, idéale pour partager de bons moments et agrémenter agréablement votre séjour.
+                </p>
+                <a href="#" class="primary-btn"
+                  >Voir la Galerie <span class="arrow_right"></span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="gallery__slider owl-carousel">
+        <div
+          class="gallery__item small__item set-bg"
+          data-setbg="img/gallery/gallery-1.png"
+        ></div>
+        <div
+          class="gallery__item set-bg"
+          data-setbg="img/gallery/gallery-2.png"
+        ></div>
+        <div
+          class="gallery__item set-bg"
+          data-setbg="img/gallery/gallery-3.png"
+        ></div>
+        <div
+          class="gallery__item set-bg"
+          data-setbg="img/gallery/gallery-4.png"
+        ></div>
+         <div
+          class="gallery__item set-bg"
+          data-setbg="img/gallery/gallery-5.png"
+        ></div>
+        <div
+          class="gallery__item set-bg"
+          data-setbg="img/gallery/gallery-6.png"
+        ></div>
+        <div
+          class="gallery__item set-bg"
+          data-setbg="img/gallery/gallery-7.png"
+        ></div>
+        <div
+          class="gallery__item set-bg"
+          data-setbg="img/gallery/gallery-8.png"
+        ></div>
+        <div
+          class="gallery__item set-bg"
+          data-setbg="img/gallery/gallery-9.png"
+        ></div>
+      </div>
+    </section>
+    <!-- Gallery Section End -->
+
+    <!-- Latest Blog Section Begin -->
+    <!-- <section class="latest-blog spad">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-12">
+            <div class="section-title">
+              <h5>Actualités & Événements</h5>
+              <h2>À découvrir sur notre blog</h2>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-lg-3 p-0 order-lg-1 col-md-6 order-md-1">
+            <div
+              class="latest__blog__pic set-bg"
+              data-setbg="img/latest-blog/lb-1.jpg"
+            ></div>
+          </div>
+          <div class="col-lg-3 p-0 order-lg-2 col-md-6 order-md-2">
+            <div class="latest__blog__text">
+              <div class="label">Hotel</div>
+              <h5>Ut enim ad minim veniam, quis nostrud</h5>
+              <p><i class="fa fa-clock-o"></i> 19th March, 2019</p>
+              <a href="#">Read More</a>
+            </div>
+          </div>
+          <div class="col-lg-3 p-0 order-lg-3 col-md-6 order-md-4">
+            <div
+              class="latest__blog__pic set-bg"
+              data-setbg="img/latest-blog/lb-2.jpg"
+            ></div>
+          </div>
+          <div class="col-lg-3 p-0 order-lg-4 col-md-6 order-md-3">
+            <div class="latest__blog__text">
+              <div class="label">Restaurant</div>
+              <h5>Ut enim ad minim veniam, quis nostrud</h5>
+              <p><i class="fa fa-clock-o"></i> 22th March, 2019</p>
+              <a href="#">Read More</a>
+            </div>
+          </div>
+          <div class="col-lg-3 p-0 order-lg-6 col-md-6 order-md-5">
+            <div
+              class="latest__blog__pic latest__blog__pic__last__row set-bg"
+              data-setbg="img/latest-blog/lb-3.jpg"
+            ></div>
+          </div>
+          <div class="col-lg-3 p-0 order-lg-5 col-md-6 order-md-6">
+            <div class="latest__blog__text">
+              <div class="label">Travel</div>
+              <h5>Ut enim ad minim veniam, quis nostrud</h5>
+              <p><i class="fa fa-clock-o"></i> 25th March, 2019</p>
+              <a href="#">Read More</a>
+            </div>
+          </div>
+          <div class="col-lg-3 p-0 order-lg-8 col-md-6 order-md-8">
+            <div
+              class="latest__blog__pic latest__blog__pic__last__row set-bg"
+              data-setbg="img/latest-blog/lb-4.jpg"
+            ></div>
+          </div>
+          <div class="col-lg-3 p-0 order-lg-7 col-md-6 order-md-7">
+            <div class="latest__blog__text">
+              <div class="label">Booking</div>
+              <h5>Ut enim ad minim veniam, quis nostrud</h5>
+              <p><i class="fa fa-clock-o"></i> 29th March, 2019</p>
+              <a href="#">Read More</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section> -->
+    <!-- Latest Blog Section End -->
+
+    <!-- Footer Section Begin -->
+    <footer class="footer set-bg" data-setbg="img/footer-bg.jpg">
+      <div class="container">
+        <div class="footer__content">
+          <div class="row">
+            <div class="col-lg-3 col-md-6 col-sm-6">
+              <div class="footer__about">
+                <div class="footer__logo">
+                  <a href="#"><img src="img/logo.png" alt="" /></a>
+                </div>
+                <h4>+229 0163941009</h4>
+                <ul>
+                  <li>Ernser Vista Suite 437, NY</li>
+                  <li>Info.colorlib@gmail.com</li>
+                </ul>
+                <div class="footer__social">
+                  <a href="#"><i class="fa fa-facebook"></i></a>
+                  <a href="#"><i class="fa fa-twitter"></i></a>
+                  <a href="#"><i class="fa fa-linkedin"></i></a>
+                  <a href="#"><i class="fa fa-youtube-play"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-3 offset-lg-1 col-md-5 offset-md-1 col-sm-6">
+              <div class="footer__widget">
+                <h4>Quick Link</h4>
+                <ul>
+                  <li><a href="#">Home</a></li>
+                  <li><a href="#">Booking</a></li>
+                  <li><a href="#">About Us</a></li>
+                  <li><a href="#">Review</a></li>
+                  <li><a href="#">Contact</a></li>
+                </ul>
+                <ul>
+                  <li><a href="#">Services</a></li>
+                  <li><a href="#">Our Room</a></li>
+                  <li><a href="#">Restaurants</a></li>
+                  <li><a href="#">Payments</a></li>
+                  <li><a href="#">Events</a></li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-lg-5 col-md-8 col-sm-12">
+              <div class="footer__newslatter">
+                <h4>Subscribe our newlatester</h4>
+                <form action="#">
+                  <input type="text" placeholder="Your E-mail Address" />
+                  <button type="submit">Subscribe</button>
+                </form>
+                <div class="footer__newslatter__find">
+                  <h5>Find Us:</h5>
+                  <div class="footer__newslatter__find__links">
+                    <a href="#"><i class="fa fa-tripadvisor"></i></a>
+                    <a href="#"><i class="fa fa-map-o"></i></a>
+                    <a href="#"><i class="fa fa-dribbble"></i></a>
+                    <a href="#"><i class="fa fa-forumbee"></i></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="footer__copyright">
+          <div class="row">
+            <div class="col-lg-7 col-md-7">
+              <div class="footer__copyright__text">
+                <p>
+                  Copyright &copy;
+                  <script>
+                    document.write(new Date().getFullYear());
+                  </script>
+                  | Hôtel Le Destin | All rights reserved | Severino KEY
+                </p>
+              </div>
+            </div>
+            <div class="col-lg-5 col-md-5">
+              <ul class="footer__copyright__links">
+                <li><a href="#">Terms Of Use</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- Footer Section End -->
+
+    <!-- Js Plugins -->
+    <script src="js/jquery-3.3.1.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/jquery.nice-select.min.js"></script>
+    <script src="js/jquery-ui.min.js"></script>
+    <script src="js/jquery.slicknav.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

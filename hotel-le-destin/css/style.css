@@ -149,7 +149,12 @@ ol {
 
 .section-title h2 {
 	font-size: 44px;
-	color: #dedee7;
+	color: #0f0f10;
+}
+
+.section-titles h3 {
+	font-size: 44px;
+	color: #b3b3b9;
 }
 
 .set-bg {

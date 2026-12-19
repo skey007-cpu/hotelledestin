@@ -508,7 +508,7 @@ ol {
 }
 
 .hero__text h4 {
-	color: #f1ede4;
+	color: #ffffff;
 	text-transform: uppercase;
 	letter-spacing: 4px;
 	margin-bottom: 35px;
@@ -516,7 +516,7 @@ ol {
 
 .hero__text h2 {
 	font-size: 72px;
-	color: #ffffff;
+	color: #e6e3e3;
 	line-height: 82px;
 }
 
@@ -1458,7 +1458,7 @@ ol {
 }
 
 .home__about__text {
-	padding-top: 200px;
+	padding-top: 190px;
 }
 
 .home__about__text .section-title {

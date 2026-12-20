@@ -333,7 +333,7 @@ Merci de me confirmer vos disponibilités et les modalités de réservation.
 Cordialement.
         `.trim();
 
-    const phone = "22942793590";
+    const phone = "22958050564";
 
     const whatsappURL =
       "https://wa.me/" + phone + "?text=" + encodeURIComponent(message);

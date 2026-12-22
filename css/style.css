@@ -36,6 +36,7 @@ h1 {
 }
 
 .texto {
+	margin-top: 15vh;
 	font-size: 60px;
 	color: #ffffff;
 	font-weight: 500;

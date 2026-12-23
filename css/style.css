@@ -35,7 +35,7 @@ h1 {
 	font-size: 70px;
 }
 
-.texto {
+/* .texto {
 	margin-top: 15vh;
 	font-size: 60px;
 	color: #ffffff;
@@ -55,7 +55,167 @@ h1 {
 	.espace{
 	display: none;
 }
+} */
+
+.espace{
+	height: 25vh;
 }
+
+/* Textes du carrousel : cachés sur ordinateur */
+.texto {
+    display: none;
+}
+
+@media (max-width: 991px) {
+
+	.espace{
+	display: none;
+    }
+
+    .testimonial__item {
+        text-align: center;
+    }
+
+    .texto-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        padding: 0 7%;
+        margin-top: 12vh;
+    }
+
+    .texto-label {
+        display: block;
+        color: #e3c58b;
+        font-size: 12px;
+        font-weight: 600;
+        letter-spacing: 4px;
+        text-transform: uppercase;
+        margin-bottom: 22px;
+        animation: fadeUp 0.8s ease both;
+    }
+
+    .texto {
+        display: block;
+        width: 100%;
+        max-width: 750px;
+        margin: 0 auto;
+        color: #ffffff;
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: clamp(30px, 5.5vw, 53px);
+        font-weight: 500;
+        line-height: 1.3;
+        letter-spacing: 0.2px;
+        text-align: center;
+        text-shadow: 0 3px 15px rgba(0, 0, 0, 0.65);
+        animation: fadeUp 1s ease both;
+    }
+
+    .texto-description {
+        max-width: 580px;
+        margin-top: 18px;
+        color: rgba(255, 255, 255, 0.9);
+        font-size: clamp(14px, 2.2vw, 17px);
+        line-height: 1.8;
+        font-weight: 400;
+        text-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+        animation: fadeUp 1.2s ease both;
+    }
+
+    .texto-separator {
+        width: 45px;
+        height: 2px;
+        background: #e3c58b;
+        margin-top: 25px;
+    }
+
+}
+
+/* Animation douce */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Adaptation aux petits smartphones */
+@media (max-width: 480px) {
+
+	.espace{
+	display: none;
+   }
+
+    .texto-container {
+        padding: 0 6%;
+        margin-top: 10vh;
+    }
+
+    .texto-label {
+        font-size: 10px;
+        letter-spacing: 3px;
+        margin-bottom: 17px;
+    }
+
+    .texto {
+        font-size: clamp(27px, 8vw, 36px);
+        line-height: 1.35;
+    }
+
+    .texto-description {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+}
+
+/* JJJJ */
+
+/* Masquer les textes sur tous les écrans par défaut */
+.texto-container,
+.texto,
+.texto-label,
+.texto-description,
+.texto-separator {
+    display: none !important;
+}
+
+/* Afficher uniquement sur tablette et smartphone */
+@media screen and (max-width: 991px) {
+
+    .texto-container {
+        display: flex !important;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        padding: 0 7%;
+        margin-top: 12vh;
+        text-align: center;
+    }
+
+    .texto,
+    .texto-label,
+    .texto-description {
+        display: block !important;
+    }
+
+    .texto-separator {
+        display: block !important;
+        width: 45px;
+        height: 2px;
+        background: #e3c58b;
+        margin-top: 25px;
+    }
+}
+
+/*  */
 
 h2 {
 	font-size: 36px;
